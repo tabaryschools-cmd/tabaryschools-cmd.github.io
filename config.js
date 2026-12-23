@@ -1,2 +1,2 @@
 // رابط البرنامج (Deploy > Web app) — ينتهي بـ /exec
-window.APP_URL = 'https://script.google.com/macros/s/AKfycbxRjMG_nYYu5XXBYUfsDIdbtK8okjHbyAd-0THcDEJ09Cjzc_aNkaCm5OKPFmraxq1x/exec';
+window.APP_URL = 'https://script.google.com/macros/s/AKfycbxRGh7rfqeXg3fkXj-6q5ayrzsBIBI1eGHj6Oq47RWSIi3b1VmUvxIClXWmzO4Hrwu0/exec';
